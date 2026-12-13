@@ -1,0 +1,34 @@
+# ComShop theme: dark navy surfaces with the gold brand accent.
+# Most of the look is set here; ui.py only adds a few finishing touches.
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#FFC928"
+backgroundColor = "#0E1016"
+secondaryBackgroundColor = "#181B23"
+textColor = "#E9EBEF"
+borderColor = "#272B35"
+linkColor = "#FFC928"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Inter, sans-serif"
+baseFontSize = 15
+headingFontSizes = ["1.875rem", "1.375rem", "1.125rem", "1rem"]
+headingFontWeights = [700, 600, 600, 600]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 700
+baseRadius = "10px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+dataframeHeaderBackgroundColor = "#1E222C"
+chartCategoricalColors = ["#FFC928", "#7AA7FF", "#5FD3A6", "#F2919A"]
+
+[theme.sidebar]
+backgroundColor = "#0A0C11"
+secondaryBackgroundColor = "#161922"
+textColor = "#E9EBEF"
+borderColor = "#1F232C"
+primaryColor = "#FFC928"

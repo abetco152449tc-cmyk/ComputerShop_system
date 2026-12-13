@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Live shop data - keep it out of version control
+comshop.db
